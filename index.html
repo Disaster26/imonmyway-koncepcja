@@ -5,209 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
 <title>Foundation for Technology Assisted Green Solutions - green ideas for Poland and Europe</title>
+<meta name="t-en" content="Foundation for Technology Assisted Green Solutions - green ideas for Poland and Europe"><meta name="t-pl" content="Fundacja FTAGS - zielone rozwiązania dla Polski i Europy">
 <meta name="description" content="Think-tank foundation working on practical green solutions: retention lakes, community forests, biogas heating for villages and a European bio-methane initiative.">
-<link rel="canonical" href="https://imonmyway.pl/">
+<link rel="canonical" href="https://ftags.org.pl/">
 <link rel="icon" href="img/znak.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/figtree-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/hero-pion-960.webp" media="(max-width:700px)">
 <link rel="preload" as="image" imagesrcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2560.webp 2560w" imagesizes="100vw" media="(min-width:701px)">
-<style>
-@font-face{font-family:"Figtree";font-weight:400 700;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
-@font-face{font-family:"Figtree";font-weight:400 700;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
-:root{
-  --zielen:#2F7D23;      /* liść z logo, przyciemniony pod kontrast */
-  --lisc:#6FAE3F;        /* jasny liść z logo */
-  --morska:#2C8273;      /* pierścień i zębatka z logo */
-  --ciemna:#123B2E;      /* kontur logo */
-  --szara:#F1F4F3;
-  --tekst:#18241F;
-  --opis:#46534D;
-  --kreska:#D9E1DD;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font:17px/1.6 "Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tekst);background:#fff}
-img{max-width:100%;display:block}
-a{color:var(--zielen)}
-h1,h2,h3{line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01em}
-h2{font-size:clamp(28px,4vw,44px)}
-h3{font-size:21px}
-p{margin:0 0 1em}
-.w{width:min(1240px,100% - 32px);margin:0 auto}
-html.pl body [lang="en"],html:not(.pl) body [lang="pl"]{display:none !important}
-
-/* naglowek */
-.top{position:fixed;inset:0 0 auto 0;z-index:20;height:64px;display:flex;align-items:center;transition:background .25s,box-shadow .25s}
-.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.marka{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;line-height:1.1;font-size:15px}
-.marka svg{width:42px;height:42px;flex:none}
-.marka small{display:block;font-weight:500;font-size:12px;opacity:.85}
-.top nav{display:flex;align-items:center;gap:26px}
-.top nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
-.jez{display:flex;border:1.5px solid rgba(255,255,255,.7);border-radius:6px;overflow:hidden}
-.jez button{font:inherit;font-size:13px;font-weight:700;padding:5px 10px;border:0;background:transparent;color:#fff;cursor:pointer}
-.jez button[aria-pressed="true"]{background:#fff;color:var(--ciemna)}
-.top.scrolled{background:#fff;box-shadow:0 1px 0 var(--kreska)}
-.top.scrolled .marka,.top.scrolled nav a{color:var(--ciemna)}
-.top.scrolled .jez{border-color:var(--ciemna)}
-.top.scrolled .jez button{color:var(--ciemna)}
-.top.scrolled .jez button[aria-pressed="true"]{background:var(--ciemna);color:#fff}
-.menu-btn{display:none}
-
-/* pierwszy ekran */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,30,22,.55) 0,rgba(8,30,22,0) 22%,rgba(8,30,22,0) 38%,rgba(8,30,22,.78) 78%,rgba(8,30,22,.9) 100%)}
-.hero .w{position:relative;z-index:1;padding:120px 0 64px}
-.hero h1{font-size:clamp(34px,5vw,68px);max-width:19ch}
-.hero .lead{font-size:clamp(17px,1.5vw,21px);max-width:44ch;margin:20px 0 28px;color:#EAF3EE}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
-.btn{display:inline-block;background:var(--zielen);color:#fff;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:6px;font-size:17px;border:0;cursor:pointer;font-family:inherit}
-.btn:hover{background:#25661B}
-.tel{color:#fff;text-decoration:none;font-weight:600}
-.tel span{opacity:.8;font-weight:400}
-
-/* zebatka - motyw z logo */
-.zab{height:14px;background:var(--morska);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath d='M0 14V8h4l2-6h8l2 6h12v6z'/%3E%3C/svg%3E") repeat-x left bottom/28px 14px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath d='M0 14V8h4l2-6h8l2 6h12v6z'/%3E%3C/svg%3E") repeat-x left bottom/28px 14px}
-
-/* o fundacji */
-.o{padding:96px 0}
-.o .w{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
-.o p{color:var(--opis);font-size:18px}
-.o h2{margin-bottom:24px}
-.krag{position:relative;aspect-ratio:1;border-radius:50%;padding:14px;border:4px solid var(--morska);max-width:520px;justify-self:center;width:100%}
-.krag img{width:100%;height:100%;object-fit:cover;border-radius:50%}
-.krag svg{position:absolute;right:2%;bottom:4%;width:26%;height:auto}
-.fakty{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--kreska)}
-.fakty li{padding:14px 0;border-bottom:1px solid var(--kreska);color:var(--tekst)}
-.fakty b{color:var(--zielen)}
-
-/* projekty */
-.proj{background:var(--szara);padding:96px 0}
-.proj .gl{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
-.proj .gl p{max-width:46ch;color:var(--opis);margin:0}
-.siatka{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
-.k{position:relative;border-radius:10px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.k.duza{grid-column:span 3}
-.k.mala{grid-column:span 2}
-.k .f{aspect-ratio:16/10;overflow:hidden}
-.k.duza .f{aspect-ratio:16/9}
-.k img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.k:hover img{transform:scale(1.03)}
-.k .t{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
-.k p{margin:0;color:var(--opis);font-size:16px}
-.stan{margin-top:auto !important;padding-top:12px;border-top:1px solid var(--kreska);font-size:15px !important;color:var(--ciemna) !important}
-.stan b{color:var(--morska)}
-
-/* pas ze zdjeciem */
-.pas{position:relative;min-height:78svh;display:flex;align-items:center;color:#fff;overflow:hidden}
-.pas img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pas::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,30,22,.82) 0,rgba(8,30,22,.55) 45%,rgba(8,30,22,.05) 80%)}
-.pas .w{position:relative;z-index:1}
-.pas blockquote{margin:0;max-width:20ch;font-size:clamp(32px,4.6vw,60px);font-weight:700;line-height:1.1}
-.pas p{max-width:46ch;margin-top:22px;font-size:18px;color:#E6F0EA}
-
-/* obszary - ciemna sekcja */
-.obs{background:var(--ciemna);color:#fff;padding:96px 0}
-.obs h2{margin-bottom:48px;max-width:20ch}
-.trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
-.trzy > div{padding:0 32px;border-left:1px solid rgba(255,255,255,.18)}
-.trzy > div:first-child{padding-left:0;border-left:0}
-.trzy h3{color:#A9D88A;margin-bottom:12px}
-.trzy p{color:#D4E2DA;margin:0}
-.jak{margin-top:64px;display:grid;grid-template-columns:1fr 1.4fr;gap:48px;padding-top:48px;border-top:1px solid rgba(255,255,255,.18)}
-.jak ul{margin:0;padding:0;list-style:none}
-.jak li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);color:#E3ECE7}
-.jak h3{font-size:26px}
-
-/* partnerzy */
-.part{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
-.part .f img{width:100%;height:100%;object-fit:cover}
-.part .t{padding:72px clamp(24px,5vw,80px);display:flex;flex-direction:column;justify-content:center;background:#fff}
-.part p{color:var(--opis);font-size:18px}
-.part h2{margin-bottom:20px}
-
-/* galeria */
-.gal{padding:0 0 96px}
-.pasek{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 8px;scrollbar-width:thin;cursor:grab}
-.pasek img{height:min(56vh,460px);width:auto;flex:none;border-radius:10px;scroll-snap-align:center;aspect-ratio:3/2;object-fit:cover}
-.gal .gl{display:flex;justify-content:space-between;align-items:end;margin-bottom:24px}
-.strz{display:flex;gap:8px}
-.strz button{width:46px;height:46px;border-radius:50%;border:2px solid var(--ciemna);background:#fff;font-size:20px;cursor:pointer;color:var(--ciemna)}
-
-/* kontakt */
-.kon{background:var(--szara);padding:96px 0}
-.kon .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
-.dane{list-style:none;padding:0;margin:24px 0 0}
-.dane li{padding:14px 0;border-bottom:1px solid var(--kreska)}
-.dane span{display:block;font-size:14px;color:var(--opis)}
-.dane a{font-weight:700;font-size:19px;color:var(--ciemna);text-decoration:none;word-break:break-word}
-form{background:#fff;padding:32px;border-radius:10px;display:grid;gap:16px}
-label{display:grid;gap:6px;font-weight:600;font-size:15px}
-input,textarea,select{font:inherit;padding:12px 14px;border:1.5px solid #C5D0CB;border-radius:6px;width:100%;background:#fff}
-textarea{min-height:130px;resize:vertical}
-input:focus,textarea:focus,select:focus{outline:2px solid var(--morska);border-color:var(--morska)}
-.uwaga{font-size:14px;color:var(--opis);margin:0}
-
-footer{background:var(--ciemna);color:#C6D5CD;padding:44px 0 32px;font-size:15px}
-footer .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
-footer b{color:#fff}
-footer a{color:#C6D5CD}
-footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.15);padding-top:20px;font-size:14px}
-.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
-.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
-.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
-.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
-.wylinka-badge b{font-weight:600}
-.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
-.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
-.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
-.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
-@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
-
-/* telefon */
-@media (max-width:900px){
-  .top nav a.nl{display:none}
-  .o .w,.kon .w,.jak,.part{grid-template-columns:1fr}
-  .o .w{gap:40px}
-  .krag{max-width:340px}
-  .k.duza,.k.mala{grid-column:span 6}
-  .trzy{grid-template-columns:1fr;gap:28px}
-  .trzy > div{padding:0;border:0}
-  .part .f{height:56vw}
-  .proj .gl,.gal .gl{flex-direction:column;align-items:flex-start}
-  footer .w{grid-template-columns:1fr 1fr}
-  footer .w > div:first-child{grid-column:1/-1}
-}
-@media (max-width:700px){
-  body{font-size:16px}
-  .top{height:58px}
-  .marka{font-size:13px}
-  .marka small{display:none}
-  .marka svg{width:36px;height:36px}
-  .hero{min-height:calc(100svh);}
-  .hero .w{padding:96px 0 28px}
-  .hero h1{font-size:clamp(30px,8.6vw,40px)}
-  .hero .lead{margin:14px 0 24px;font-size:16px}
-  .btn{padding:14px 22px;font-size:16px}
-  .o,.proj,.obs,.kon{padding:64px 0}
-  .pas{min-height:70svh}
-  .pas::after{background:linear-gradient(180deg,rgba(8,30,22,.15) 0,rgba(8,30,22,.85) 70%)}
-  .pas{align-items:flex-end;padding-bottom:40px}
-  .part .t{padding:48px 16px}
-  .pasek img{height:240px}
-  form{padding:20px}
-  .strz{display:none}
-}
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.k img{transition:none}}
-</style>
+<link rel="stylesheet" href="css/style.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"Foundation for Technology Assisted Green Solutions","alternateName":"FTAGS","url":"https://ftags.org.pl/","logo":"https://ftags.org.pl/img/znak.svg","email":"elizabeth.thomas@ftags.org.pl","telephone":"+61424235533","address":{"@type":"PostalAddress","streetAddress":"ul. Sielecka 67/69 lok. 16","postalCode":"00-738","addressLocality":"Warszawa","addressCountry":"PL"},"sameAs":["https://www.facebook.com/Foundationfortechnologyassistedgreensolutions/"]}</script>
 </head>
 <body>
-
 <header class="top" id="top">
   <div class="w">
-    <a class="marka" href="#" aria-label="FTAGS">
+    <a class="marka" href="./" aria-label="FTAGS - home">
       <svg viewBox="0 0 100 100"  aria-hidden="true" focusable="false">
 <circle cx="50" cy="50" r="46" fill="#F3F6E6" stroke="#2C8273" stroke-width="4"/>
 <path d="M45.0 70.0 L48.0 72.5 L47.3 74.9 L43.5 75.5 L42.4 77.1 L43.1 80.9 L41.1 82.3 L37.8 80.3 L35.9 80.8 L34.0 84.2 L31.5 84.0 L30.2 80.3 L28.5 79.5 L24.9 80.9 L23.1 79.1 L24.5 75.5 L23.7 73.8 L20.0 72.5 L19.8 70.0 L23.2 68.1 L23.7 66.2 L21.7 62.9 L23.1 60.9 L26.9 61.6 L28.5 60.5 L29.1 56.7 L31.5 56.0 L34.0 59.0 L35.9 59.2 L38.9 56.7 L41.1 57.7 L41.1 61.6 L42.4 62.9 L46.3 62.9 L47.3 65.1 L44.8 68.1Z" fill="#6FAE3F" stroke="#123B2E" stroke-width="2" stroke-linejoin="round"/>
@@ -224,18 +35,23 @@ footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-b
 </svg>
       <span><span class="dl">FTAGS</span><small lang="en">Foundation for Technology Assisted Green Solutions</small><small lang="pl">Fundacja na rzecz zielonych rozwiązań wspieranych technologią</small></span>
     </a>
+    <div class="prawa">
     <nav aria-label="Menu">
-      <a class="nl" href="#projects"><span lang="en">Projects</span><span lang="pl">Projekty</span></a>
-      <a class="nl" href="#about"><span lang="en">About</span><span lang="pl">O fundacji</span></a>
-      <a class="nl" href="#contact"><span lang="en">Contact</span><span lang="pl">Kontakt</span></a>
+      <a class="nl" href="projects"><span lang="en">Projects</span><span lang="pl">Nasze projekty</span></a>
+      <a class="nl" href="petitions"><span lang="en">Petitions</span><span lang="pl">Petycje</span></a>
+      <a class="nl" href="blog"><span lang="en">Blog</span><span lang="pl">Blog</span></a>
+      <a class="nl" href="about"><span lang="en">About</span><span lang="pl">O fundacji</span></a>
+      <a class="nl" href="support-us"><span lang="en">Support us</span><span lang="pl">Wesprzyj nas</span></a>
+      <a class="nl" href="contact"><span lang="en">Contact</span><span lang="pl">Kontakt</span></a>
+    </nav>
       <div class="jez" role="group" aria-label="Language">
         <button type="button" data-l="en" aria-pressed="true">EN</button>
         <button type="button" data-l="pl" aria-pressed="false">PL</button>
       </div>
-    </nav>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
   </div>
 </header>
-
 <main>
 <section class="hero">
   <picture>
@@ -246,31 +62,23 @@ footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-b
     <h1><span lang="en">Green solutions for Polish villages and Europe, from idea to policy</span><span lang="pl">Zielone rozwiązania dla polskich wsi i Europy, od pomysłu do decyzji</span></h1>
     <p class="lead"><span lang="en">We are a think-tank foundation. We turn practical ideas, from retention lakes and community forests to biogas heating, into petitions and proposals that ministries take seriously.</span><span lang="pl">Jesteśmy fundacją typu think-tank. Praktyczne pomysły, od zbiorników retencyjnych i lasów zakładanych przez mieszkańców po ogrzewanie z biogazu, zamieniamy w petycje i propozycje, którymi zajmują się ministerstwa.</span></p>
     <div class="cta">
-      <a class="btn" href="#projects"><span lang="en">See our projects</span><span lang="pl">Zobacz nasze projekty</span></a>
+      <a class="btn" href="projects"><span lang="en">See our projects</span><span lang="pl">Zobacz nasze projekty</span></a>
       <a class="tel" href="tel:+61424235533"><span>tel.</span> +61 424 235 533</a>
     </div>
   </div>
 </section>
-
-<section class="o" id="about">
+<section class="o">
   <div class="w">
     <div>
       <h2><span lang="en">Great ideas shouldn't stay in a drawer</span><span lang="pl">Dobre pomysły nie powinny leżeć w szufladzie</span></h2>
-      <p lang="en">Our journey began with holistic well-being and the Alexander Technique. As we grew, so did our vision. Today we bridge the gap between grassroots ideas and high-level policy: we develop projects and propose concrete changes to governments, policy makers and international NGOs.</p>
-      <p lang="pl">Zaczynaliśmy od zdrowia i dobrostanu, od Techniki Alexandra. Z czasem nasze cele urosły. Dziś łączymy oddolne pomysły z decyzjami na najwyższym szczeblu: tworzymy projekty i proponujemy konkretne zmiany rządom, decydentom i międzynarodowym organizacjom pozarządowym.</p>
-      <p lang="en">The turning point came when the Polish Government seriously considered our petition for common heating systems in rural villages. Since then we have opened our archives and committed to turning years of projects, big and small, into reality.</p>
-      <p lang="pl">Przełomem była petycja o wspólne systemy ogrzewania na wsiach, którą polski rząd potraktował poważnie. Od tego czasu wyciągamy z archiwum projekty z wielu lat, duże i małe, i krok po kroku doprowadzamy je do realizacji.</p>
-      <ul class="fakty">
-        <li lang="en"><b>Inspire</b> governments, policy makers and major international NGOs</li>
-        <li lang="pl"><b>Inspirujemy</b> rządy, decydentów i duże organizacje międzynarodowe</li>
-        <li lang="en"><b>Propose</b> actionable policy changes and sustainable development frameworks</li>
-        <li lang="pl"><b>Proponujemy</b> konkretne zmiany w przepisach i programach rozwoju</li>
-        <li lang="en"><b>Provide</b> ready blueprints for local and national governance</li>
-        <li lang="pl"><b>Przygotowujemy</b> gotowe rozwiązania dla gmin i administracji państwowej</li>
-      </ul>
+      <p lang="en">Our journey began with holistic well-being and the Alexander Technique. Today we bridge the gap between grassroots ideas and high-level policy: we develop projects and propose concrete changes to governments, policy makers and international NGOs.</p>
+<p lang="pl">Zaczynaliśmy od zdrowia i dobrostanu, od Techniki Alexandra. Dziś łączymy oddolne pomysły z decyzjami na najwyższym szczeblu: tworzymy projekty i proponujemy konkretne zmiany rządom, decydentom i międzynarodowym organizacjom pozarządowym.</p>
+      <p lang="en">The turning point came when the Polish Government seriously considered our petition for common heating systems in rural villages.</p>
+<p lang="pl">Przełomem była petycja o wspólne systemy ogrzewania na wsiach, którą polski rząd potraktował poważnie.</p>
+      <div class="btns"><a class="btn2" href="about"><span lang="en">About the foundation</span><span lang="pl">Więcej o fundacji</span></a></div>
     </div>
     <div class="krag">
-      <img src="img/las-1024.webp" srcset="img/las-640.webp 640w, img/las-1024.webp 1024w" sizes="(max-width:900px) 340px, 520px" width="1024" height="767" alt="Forest seen from above" loading="lazy">
+      <img src="img/las-1024.webp" srcset="img/las-640.webp 640w, img/las-1024.webp 1024w, img/las-1600.webp 1600w" sizes="(max-width:900px) 340px, 520px" width="1024" height="767" alt="Forest seen from above" loading="lazy">
       <svg viewBox="0 0 100 100"  aria-hidden="true" focusable="false">
 <circle cx="50" cy="50" r="46" fill="#F3F6E6" stroke="#2C8273" stroke-width="4"/>
 <path d="M45.0 70.0 L48.0 72.5 L47.3 74.9 L43.5 75.5 L42.4 77.1 L43.1 80.9 L41.1 82.3 L37.8 80.3 L35.9 80.8 L34.0 84.2 L31.5 84.0 L30.2 80.3 L28.5 79.5 L24.9 80.9 L23.1 79.1 L24.5 75.5 L23.7 73.8 L20.0 72.5 L19.8 70.0 L23.2 68.1 L23.7 66.2 L21.7 62.9 L23.1 60.9 L26.9 61.6 L28.5 60.5 L29.1 56.7 L31.5 56.0 L34.0 59.0 L35.9 59.2 L38.9 56.7 L41.1 57.7 L41.1 61.6 L42.4 62.9 L46.3 62.9 L47.3 65.1 L44.8 68.1Z" fill="#6FAE3F" stroke="#123B2E" stroke-width="2" stroke-linejoin="round"/>
@@ -288,125 +96,61 @@ footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-b
     </div>
   </div>
 </section>
-
 <div class="zab" aria-hidden="true"></div>
-<section class="proj" id="projects">
+<section class="proj">
   <div class="w">
-    <div class="gl">
+    <div class="zap">
       <h2><span lang="en">Our projects</span><span lang="pl">Nasze projekty</span></h2>
-      <p lang="en">Each project starts as a concrete proposal and goes straight to the people who can make it happen. Here is where they stand.</p>
-      <p lang="pl">Każdy projekt to konkretna propozycja, która trafia prosto do osób, które mogą ją wprowadzić. Tak wygląda ich obecny stan.</p>
+      <p lang="en">Each project starts as a concrete proposal and goes straight to the people who can make it happen.</p>
+<p lang="pl">Każdy projekt to konkretna propozycja, która trafia prosto do osób, które mogą ją wprowadzić.</p>
     </div>
-    <div class="siatka">
-      <article class="k duza">
-        <div class="f"><img src="img/pomost-1024.webp" srcset="img/pomost-640.webp 640w, img/pomost-1024.webp 1024w, img/pomost-1600.webp 1600w" sizes="(max-width:900px) 100vw, 610px" width="1024" height="768" alt="Children jumping into a lake from a wooden pier" loading="lazy"></div>
-        <div class="t">
-          <h3><span lang="en">Local Retention and Recreation Centres</span><span lang="pl">Lokalne Centra Retencyjno-Rekreacyjne</span></h3>
-          <p lang="en">Lakes fed by rainwater and snowmelt in Polish municipalities: places to swim, sail and fish that also restore groundwater, protect against droughts and floods and boost biodiversity. A two-stage, chemical-free bio-retention system keeps the water clean.</p>
-          <p lang="pl">Zbiorniki zasilane deszczówką i wodą z roztopów w polskich gminach: miejsca do kąpieli, żeglowania i wędkowania, które przy okazji odbudowują wody gruntowe, chronią przed suszą i powodzią i wspierają bioróżnorodność. Wodę oczyszcza dwustopniowy, naturalny system bioretencji, bez chemii.</p>
-          <p class="stan" lang="en"><b>Status:</b> revised petition submitted, aimed at the EU 2028-2034 funding period</p>
-          <p class="stan" lang="pl"><b>Stan:</b> złożona poprawiona petycja, z myślą o funduszach UE na lata 2028-2034</p>
-        </div>
-      </article>
-      <article class="k duza">
-        <div class="f"><img src="img/biogazownia-1024.webp" srcset="img/biogazownia-640.webp 640w, img/biogazownia-1024.webp 1024w, img/biogazownia-1600.webp 1600w" sizes="(max-width:900px) 100vw, 610px" width="1024" height="683" alt="Biogas tanks in a green countryside" loading="lazy"></div>
-        <div class="t">
-          <h3><span lang="en">Eco-Village National Pilot Programme</span><span lang="pl">Ogólnopolski pilotaż Eko-Wieś</span></h3>
-          <p lang="en">Municipal micro-heating networks powered by local agricultural and communal biogas plants. Local bio-waste becomes clean heat, electricity and natural fertiliser, an affordable answer to energy poverty and smog.</p>
-          <p lang="pl">Gminne mikrosieci ciepłownicze zasilane z lokalnych biogazowni rolniczych i komunalnych. Bioodpady zamieniają się w czyste ciepło, prąd i naturalny nawóz, a mieszkańcy dostają tańszą odpowiedź na ubóstwo energetyczne i smog.</p>
-          <p class="stan" lang="en"><b>Status:</b> positively evaluated by the Ministry of Climate and Environment, forwarded to NFOŚiGW for analysis</p>
-          <p class="stan" lang="pl"><b>Stan:</b> pozytywna ocena Ministerstwa Klimatu i Środowiska, przekazany do analizy w NFOŚiGW</p>
-        </div>
-      </article>
-      <article class="k mala">
-        <div class="f"><img src="img/sadzenie-640.webp" srcset="img/sadzenie-640.webp 640w, img/sadzenie-1024.webp 1024w" sizes="(max-width:900px) 100vw, 400px" width="640" height="427" alt="Hands planting a young seedling" loading="lazy"></div>
-        <div class="t">
-          <h3><span lang="en">Forest Gardens and Generational Forests</span><span lang="pl">Ogrody Leśne i Lasy Pokoleń</span></h3>
-          <p lang="en">Citizens buy a small low-grade plot and plant it with free seedlings from State Forests: a nature retreat for families and seniors, or a young forest left as a gift for grandchildren. No new laws and no extra state budget needed.</p>
-          <p lang="pl">Mieszkańcy kupują niewielką działkę rolną słabej klasy i obsadzają ją darmowymi sadzonkami z Lasów Państwowych: ogród leśny dla rodzin i seniorów albo młody las zostawiony wnukom. Bez zmian w prawie i bez dodatkowych wydatków z budżetu.</p>
-          <p class="stan" lang="en"><b>Status:</b> new petition with State Forests and the Ministry</p>
-          <p class="stan" lang="pl"><b>Stan:</b> nowa petycja w Lasach Państwowych i ministerstwie</p>
-        </div>
-      </article>
-      <article class="k mala">
-        <div class="f"><img src="img/laka-640.webp" srcset="img/laka-640.webp 640w, img/laka-1024.webp 1024w" sizes="(max-width:900px) 100vw, 400px" width="640" height="360" alt="Colourful meadow near a village" loading="lazy"></div>
-        <div class="t">
-          <h3><span lang="en">Clean Air for Polish Villages</span><span lang="pl">Czyste powietrze dla polskich wsi</span></h3>
-          <p lang="en">Shared district heating for villages, ideally powered by biomethane. One system can carry advanced industrial filters instead of hundreds of separate household chimneys.</p>
-          <p lang="pl">Wspólne ciepłownie dla wsi, docelowo zasilane biometanem. Jeden system można wyposażyć w nowoczesne filtry przemysłowe zamiast setek osobnych kominów.</p>
-          <p class="stan" lang="en"><b>Status:</b> endorsed and passed to the Minister of Climate and Environment</p>
-          <p class="stan" lang="pl"><b>Stan:</b> poparta i przekazana Ministrowi Klimatu i Środowiska</p>
-        </div>
-      </article>
-      <article class="k mala">
-        <div class="f"><img src="img/biometan-640.webp" srcset="img/biometan-640.webp 640w, img/biometan-1024.webp 1024w" sizes="(max-width:900px) 100vw, 400px" width="640" height="360" alt="Bio-methane tanks seen from above" loading="lazy"></div>
-        <div class="t">
-          <h3><span lang="en">European Bio-Methane Initiative</span><span lang="pl">Europejska inicjatywa biometanowa</span></h3>
-          <p lang="en">A European Citizens' Initiative: obligatory bio-waste collection, methane captured from landfills and sewage plants, and bio-methane pumps at every petrol station, so cars run on fuel made from waste.</p>
-          <p lang="pl">Europejska Inicjatywa Obywatelska: obowiązkowa zbiórka bioodpadów, wychwyt metanu ze składowisk i oczyszczalni oraz dystrybutory biometanu na każdej stacji, żeby samochody jeździły na paliwie z odpadów.</p>
-          <p class="stan" lang="en"><b>Status:</b> looking for NGO partners from 7 EU countries</p>
-          <p class="stan" lang="pl"><b>Stan:</b> szukamy partnerów z 7 krajów UE</p>
-        </div>
-      </article>
-    </div>
+    <div class="trzyk"><article class="kafel"><div class="f"><img src="img/pomost-1024.webp" srcset="img/pomost-640.webp 640w, img/pomost-1024.webp 1024w, img/pomost-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:900px) 50vw, 400px" width="1024" height="768" alt="Local Retention and Recreation Centres" loading="lazy"></div><div class="t"><h3><span lang="en">Local Retention and Recreation Centres</span><span lang="pl">Lokalne Centra Retencyjno-Rekreacyjne</span></h3><p lang="en">Rainwater lakes in Polish municipalities: places to swim, sail and fish that also protect against droughts and floods.</p>
+<p lang="pl">Zbiorniki na deszczówkę w polskich gminach: miejsca do kąpieli, żeglowania i wędkowania, które chronią przed suszą i powodzią.</p><p class="stan2" lang="en"><b>Status:</b> Revised petition submitted, aimed at the EU 2028-2034 funding period</p><p class="stan2" lang="pl"><b>Stan:</b> Złożona poprawiona petycja, z myślą o funduszach UE na lata 2028-2034</p><a class="rozwin" href="projects#retention" style="text-decoration:none"><span lang="en">Read more</span><span lang="pl">Czytaj dalej</span></a></div></article><article class="kafel"><div class="f"><img src="img/biogazownia-1024.webp" srcset="img/biogazownia-640.webp 640w, img/biogazownia-1024.webp 1024w, img/biogazownia-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:900px) 50vw, 400px" width="1024" height="683" alt="Eco-Village National Pilot Programme" loading="lazy"></div><div class="t"><h3><span lang="en">Eco-Village National Pilot Programme</span><span lang="pl">Ogólnopolski pilotaż Eko-Wieś</span></h3><p lang="en">Village micro-heating networks powered by local biogas plants: clean heat, power and fertiliser from bio-waste.</p>
+<p lang="pl">Wiejskie mikrosieci ciepłownicze zasilane z lokalnych biogazowni: czyste ciepło, prąd i nawóz z bioodpadów.</p><p class="stan2" lang="en"><b>Status:</b> Positively evaluated by the Ministry of Climate and Environment, forwarded to NFOŚiGW for analysis</p><p class="stan2" lang="pl"><b>Stan:</b> Pozytywna ocena Ministerstwa Klimatu i Środowiska, przekazany do analizy w NFOŚiGW</p><a class="rozwin" href="projects#eco-village" style="text-decoration:none"><span lang="en">Read more</span><span lang="pl">Czytaj dalej</span></a></div></article><article class="kafel"><div class="f"><img src="img/sadzenie-1024.webp" srcset="img/sadzenie-640.webp 640w, img/sadzenie-1024.webp 1024w, img/sadzenie-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:900px) 50vw, 400px" width="1024" height="683" alt="Forest Gardens and Generational Forests" loading="lazy"></div><div class="t"><h3><span lang="en">Forest Gardens and Generational Forests</span><span lang="pl">Ogrody Leśne i Lasy Pokoleń</span></h3><p lang="en">Citizens plant small low-grade plots with free seedlings: a retreat for families or a young forest for grandchildren.</p>
+<p lang="pl">Mieszkańcy obsadzają małe działki słabej klasy darmowymi sadzonkami: ogród dla rodziny albo młody las dla wnuków.</p><p class="stan2" lang="en"><b>Status:</b> New petition submitted to the State Forests and the Ministry of Climate and Environment</p><p class="stan2" lang="pl"><b>Stan:</b> Nowa petycja złożona w Lasach Państwowych i Ministerstwie Klimatu i Środowiska</p><a class="rozwin" href="projects#forest-gardens" style="text-decoration:none"><span lang="en">Read more</span><span lang="pl">Czytaj dalej</span></a></div></article></div>
+    <div class="btns" style="margin-top:32px"><a class="btn" href="projects"><span lang="en">All projects</span><span lang="pl">Wszystkie projekty</span></a></div>
   </div>
 </section>
-
 <section class="pas">
-  <img src="img/maki-1600.webp" srcset="img/maki-1024.webp 1024w, img/maki-1600.webp 1600w, img/maki-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="Field of red poppies and cornflowers" loading="lazy">
+  <img src="img/maki-1024.webp" srcset="img/maki-640.webp 640w, img/maki-1024.webp 1024w, img/maki-1600.webp 1600w, img/maki-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="Field of red poppies and cornflowers" loading="lazy">
   <div class="w">
     <blockquote><span lang="en">We are working on an international project to reverse global warming.</span><span lang="pl">Pracujemy nad międzynarodowym projektem odwrócenia globalnego ocieplenia.</span></blockquote>
     <p lang="en">Details will follow as soon as we get the answer. Follow us to be the first to know.</p>
-    <p lang="pl">Szczegóły podamy, gdy tylko otrzymamy odpowiedź. Zapraszamy do śledzenia naszych wiadomości.</p>
+<p lang="pl">Szczegóły podamy, gdy tylko otrzymamy odpowiedź. Zapraszamy do śledzenia naszych wiadomości.</p>
   </div>
 </section>
-
+<section class="sek szara">
+  <div class="w">
+    <div class="zap">
+      <h2><span lang="en">Sign our petitions</span><span lang="pl">Podpisz nasze petycje</span></h2>
+      <p lang="en">Four petitions are already with Polish ministries and institutions. Your signature makes them stronger.</p>
+<p lang="pl">Cztery petycje są już w polskich ministerstwach i instytucjach. Twój podpis wzmacnia każdą z nich.</p>
+    </div>
+    <div class="btns" style="margin-top:24px"><a class="btn" href="petitions"><span lang="en">See petitions</span><span lang="pl">Zobacz petycje</span></a><a class="btn2" href="blog"><span lang="en">Read our blogs</span><span lang="pl">Czytaj nasze blogi</span></a></div>
+  </div>
+</section>
 <section class="obs">
   <div class="w">
     <h2><span lang="en">Three areas we work in</span><span lang="pl">Trzy obszary naszej pracy</span></h2>
     <div class="trzy">
-      <div>
-        <h3><span lang="en">Climate action</span><span lang="pl">Klimat</span></h3>
-        <p lang="en">Practical local and global solutions against global warming: water retention, reforestation, clean heat and fuel from waste.</p>
-        <p lang="pl">Praktyczne lokalne i globalne sposoby na globalne ocieplenie: retencja wody, zalesianie, czyste ciepło i paliwo z odpadów.</p>
-      </div>
-      <div>
-        <h3><span lang="en">Social issues</span><span lang="pl">Sprawy społeczne</span></h3>
-        <p lang="en">Inclusive communities and social progress: places to meet, swim and rest close to home, and projects against senior isolation.</p>
-        <p lang="pl">Otwarte społeczności i rozwój: miejsca do spotkań, kąpieli i odpoczynku blisko domu oraz projekty przeciw samotności seniorów.</p>
-      </div>
-      <div>
-        <h3><span lang="en">Health and well-being</span><span lang="pl">Zdrowie i dobrostan</span></h3>
-        <p lang="en">Physical and mental health supported at a systemic level, the area where our foundation began.</p>
-        <p lang="pl">Zdrowie fizyczne i psychiczne wspierane systemowo, czyli obszar, od którego zaczęła się nasza fundacja.</p>
-      </div>
-    </div>
-    <div class="jak">
-      <h3><span lang="en">How a project moves forward</span><span lang="pl">Jak projekt idzie do przodu</span></h3>
-      <ul lang="en">
-        <li>We write a concrete proposal with costs, legal basis and funding sources.</li>
-        <li>We submit it as an official petition to the right ministry or institution.</li>
-        <li>We listen to the answer, fix every legal and technical hurdle and submit again.</li>
-      </ul>
-      <ul lang="pl">
-        <li>Piszemy konkretną propozycję: koszty, podstawa prawna, źródła finansowania.</li>
-        <li>Składamy ją jako oficjalną petycję do właściwego ministerstwa lub instytucji.</li>
-        <li>Analizujemy odpowiedź, usuwamy przeszkody prawne i techniczne i składamy ponownie.</li>
-      </ul>
+      <div><h3><span lang="en">Climate action</span><span lang="pl">Klimat</span></h3><p lang="en">Practical local and global solutions against global warming: water retention, reforestation, clean heat and fuel from waste.</p>
+<p lang="pl">Praktyczne lokalne i globalne sposoby na globalne ocieplenie: retencja wody, zalesianie, czyste ciepło i paliwo z odpadów.</p></div>
+      <div><h3><span lang="en">Social issues</span><span lang="pl">Sprawy społeczne</span></h3><p lang="en">Inclusive communities and social progress: places to meet, swim and rest close to home, and projects against senior isolation.</p>
+<p lang="pl">Otwarte społeczności i rozwój: miejsca do spotkań, kąpieli i odpoczynku blisko domu oraz projekty przeciw samotności seniorów.</p></div>
+      <div><h3><span lang="en">Health and well-being</span><span lang="pl">Zdrowie i dobrostan</span></h3><p lang="en">Physical and mental health supported at a systemic level, the area where our foundation began.</p>
+<p lang="pl">Zdrowie fizyczne i psychiczne wspierane systemowo, czyli obszar, od którego zaczęła się nasza fundacja.</p></div>
     </div>
   </div>
 </section>
-
 <section class="part">
-  <div class="f"><img src="img/jezioro-1024.webp" srcset="img/jezioro-640.webp 640w, img/jezioro-1024.webp 1024w, img/jezioro-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" width="1024" height="680" alt="People swimming in a turquoise lake" loading="lazy"></div>
+  <div class="f"><img src="img/jezioro-1024.webp" srcset="img/jezioro-640.webp 640w, img/jezioro-1024.webp 1024w, img/jezioro-1600.webp 1600w, img/jezioro-2560.webp 2560w" sizes="(max-width:900px) 100vw, 50vw" width="1024" height="680" alt="People swimming in a turquoise lake" loading="lazy"></div>
   <div class="t">
     <h2><span lang="en">Are you one of the 7?</span><span lang="pl">Czy jesteście jedną z 7 organizacji?</span></h2>
-    <p lang="en">To register the European Citizens' Initiative we need a citizens' committee: NGOs from seven different EU member states. If your organisation works on renewable energy, climate policy, the circular economy or fuel independence, let's build it together and start collecting the one million signatures needed to change EU law.</p>
-    <p lang="pl">Do rejestracji Europejskiej Inicjatywy Obywatelskiej potrzebny jest komitet obywatelski: organizacje z siedmiu różnych krajów UE. Jeśli Wasza organizacja zajmuje się energią odnawialną, polityką klimatyczną, gospodarką obiegu zamkniętego albo niezależnością paliwową, zbudujmy go razem i zbierzmy milion podpisów potrzebnych do zmiany prawa UE.</p>
-    <div class="cta"><a class="btn" href="#contact"><span lang="en">Become a partner</span><span lang="pl">Zostańcie partnerem</span></a></div>
+    <p lang="en">To register the European Citizens' Initiative on bio-methane we need NGOs from seven EU member states. Let's build the committee together.</p>
+<p lang="pl">Do rejestracji Europejskiej Inicjatywy Obywatelskiej w sprawie biometanu potrzebujemy organizacji z siedmiu krajów UE. Zbudujmy komitet razem.</p>
+    <div class="cta"><a class="btn" href="support-us#partners"><span lang="en">Become a partner</span><span lang="pl">Zostańcie partnerem</span></a></div>
   </div>
 </section>
-
 <section class="gal" aria-label="Gallery">
   <div class="w gl" style="padding-top:96px">
     <h2><span lang="en">Places we want to change</span><span lang="pl">Miejsca, które chcemy zmieniać</span></h2>
@@ -421,77 +165,39 @@ footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-b
     <img src="img/sadzenie-1024.webp" srcset="img/sadzenie-640.webp 640w, img/sadzenie-1024.webp 1024w" sizes="700px" width="1024" height="683" alt="Planting a seedling" loading="lazy">
   </div>
 </section>
-
-<section class="kon" id="contact">
-  <div class="w">
-    <div>
-      <h2><span lang="en">Let's talk</span><span lang="pl">Porozmawiajmy</span></h2>
-      <p lang="en" style="color:var(--opis);margin-top:16px">Partnership, a project idea, a question from a municipality or the media: write or call.</p>
-      <p lang="pl" style="color:var(--opis);margin-top:16px">Partnerstwo, pomysł na projekt, pytanie od gminy albo mediów: prosimy o wiadomość lub telefon.</p>
-      <ul class="dane">
-        <li><span lang="en">Phone</span><span lang="pl">Telefon</span><a href="tel:+61424235533">+61 424 235 533</a></li>
-        <li><span>E-mail</span><a href="mailto:elizabeth.thomas@ftags.org.pl">elizabeth.thomas@ftags.org.pl</a></li>
-        <li><span>Facebook</span><a href="https://www.facebook.com/Foundationfortechnologyassistedgreensolutions/" rel="noopener">Foundation for Technology Assisted Green Solutions</a></li>
-      </ul>
-    </div>
-    <form onsubmit="return false" aria-label="Contact form">
-      <label><span lang="en">Name</span><span lang="pl">Imię i nazwisko</span><input name="n" autocomplete="name"></label>
-      <label><span lang="en">Organisation (optional)</span><span lang="pl">Organizacja (opcjonalnie)</span><input name="o" autocomplete="organization"></label>
-      <label>E-mail<input name="e" type="email" autocomplete="email"></label>
-      <label><span lang="en">Subject</span><span lang="pl">Temat</span>
-        <select name="t">
-          <option lang="en">Partnership in the European Initiative</option><option lang="pl">Partnerstwo w inicjatywie europejskiej</option>
-          <option lang="en">A project or a question</option><option lang="pl">Projekt albo pytanie</option>
-          <option lang="en">Media</option><option lang="pl">Media</option>
-        </select></label>
-      <label><span lang="en">Message</span><span lang="pl">Wiadomość</span><textarea name="w"></textarea></label>
-      <button class="btn" type="submit"><span lang="en">Send message</span><span lang="pl">Wyślij wiadomość</span></button>
-      <p class="uwaga" lang="en">Preview form, messages are not sent yet.</p>
-      <p class="uwaga" lang="pl">Formularz pokazowy, wiadomości nie są jeszcze wysyłane.</p>
-    </form>
-  </div>
-</section>
+<section class="pas2"><div class="w"><div><h2><span lang="en">Support green solutions</span><span lang="pl">Wesprzyj zielone rozwiązania</span></h2><p lang="en">Sign a petition, become a partner or help us financially.</p>
+<p lang="pl">Podpisz petycję, zostań partnerem albo pomóż nam finansowo.</p></div><div class="btns" style="margin:0"><a class="btn" href="support-us"><span lang="en">Support us</span><span lang="pl">Wesprzyj nas</span></a></div></div></section>
 </main>
-
 <footer>
   <div class="w">
     <div>
       <b>Foundation for Technology Assisted Green Solutions</b>
-      <p lang="en" style="margin-top:8px">The change of name is being registered by the Polish court; formally the foundation still operates as Fundacja Technika Alexandra, Gdynia.</p>
-      <p lang="pl" style="margin-top:8px">Zmiana nazwy jest w trakcie rejestracji w sądzie; formalnie fundacja działa jeszcze jako Fundacja Technika Alexandra, Gdynia.</p>
+      <p style="margin-top:8px">ul. Sielecka 67/69 lok. 16, 00-738 Warszawa<br>KRS 0001024337, NIP 586-239-04-44</p>
     </div>
     <div>
-      <b lang="en">Contact</b><b lang="pl">Kontakt</b><br>
+      <b><span lang="en">Contact</span><span lang="pl">Kontakt</span></b><br>
       <a href="tel:+61424235533">+61 424 235 533</a><br>
-      <a href="mailto:elizabeth.thomas@ftags.org.pl">elizabeth.thomas@ftags.org.pl</a>
+      <a href="mailto:elizabeth.thomas@ftags.org.pl">elizabeth.thomas@ftags.org.pl</a><br>
+      <a href="https://www.facebook.com/Foundationfortechnologyassistedgreensolutions/" rel="noopener">Facebook</a>
     </div>
     <div>
-      <b lang="en">Menu</b><b lang="pl">Menu</b><br>
-      <a href="#projects"><span lang="en">Projects</span><span lang="pl">Projekty</span></a><br>
-      <a href="#about"><span lang="en">About</span><span lang="pl">O fundacji</span></a><br>
-      <a href="#contact"><span lang="en">Contact</span><span lang="pl">Kontakt</span></a>
+      <b><span lang="en">Our work</span><span lang="pl">Działania</span></b><br>
+      <a href="projects"><span lang="en">Projects</span><span lang="pl">Nasze projekty</span></a><br>
+<a href="petitions"><span lang="en">Petitions</span><span lang="pl">Petycje</span></a><br>
+<a href="blog"><span lang="en">Blog</span><span lang="pl">Blog</span></a>
+    </div>
+    <div>
+      <b><span lang="en">Foundation</span><span lang="pl">Fundacja</span></b><br>
+      <a href="about"><span lang="en">About</span><span lang="pl">O fundacji</span></a><br>
+<a href="support-us"><span lang="en">Support us</span><span lang="pl">Wesprzyj nas</span></a><br>
+<a href="contact"><span lang="en">Contact</span><span lang="pl">Kontakt</span></a><br>
+<a href="privacy"><span lang="en">Privacy policy</span><span lang="pl">Polityka prywatności</span></a>
     </div>
     <div class="dol">
       <span>&copy; 2026 FTAGS. <span lang="en">Photos are illustrative (Unsplash).</span><span lang="pl">Zdjęcia poglądowe (Unsplash).</span></span>
-      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=imonmyway.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
     </div>
   </div>
 </footer>
-
-<script>
-(function(){
-  var h=document.documentElement,b=document.querySelectorAll('.jez button');
-  function ustaw(l){h.classList.toggle('pl',l==='pl');h.lang=l;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.l===l)});try{localStorage.setItem('ftags-l',l)}catch(e){}
-    document.querySelectorAll('select').forEach(function(s){var o=[].slice.call(s.options).find(function(o){return o.lang===l});if(o)s.value=o.value;});}
-  b.forEach(function(x){x.addEventListener('click',function(){ustaw(x.dataset.l)})});
-  try{var z=localStorage.getItem('ftags-l');if(z)ustaw(z)}catch(e){}
-  var t=document.getElementById('top');function sc(){t.classList.toggle('scrolled',scrollY>40)}addEventListener('scroll',sc,{passive:true});sc();
-  var p=document.querySelector('.pasek');
-  document.querySelectorAll('.strz button').forEach(function(x){x.addEventListener('click',function(){p.scrollBy({left:x.dataset.k*p.clientWidth*.7,behavior:'smooth'})})});
-  var d=false,sx,sl;p.addEventListener('mousedown',function(e){d=true;sx=e.pageX;sl=p.scrollLeft;p.style.scrollSnapType='none'});
-  addEventListener('mouseup',function(){if(d){d=false;p.style.scrollSnapType=''}});
-  p.addEventListener('mousemove',function(e){if(d){e.preventDefault();p.scrollLeft=sl-(e.pageX-sx)}});
-})();
-</script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>
