@@ -286,6 +286,8 @@ footer .w{grid-template-columns:1.3fr 1fr 1fr 1fr}
   .top.otw{background:#fff}
   .top.otw .marka{color:var(--ciemna)}
   .top.otw .menu-btn{border-color:var(--ciemna);color:var(--ciemna)}
+  .top.otw .jez{border-color:var(--ciemna)}.top.otw .jez button{color:var(--ciemna)}
+  .top.otw .jez button[aria-pressed="true"]{background:var(--ciemna);color:#fff}
 }
 @media (max-width:900px){
   .kafle,.wpisy,.trzyk{grid-template-columns:1fr 1fr}
@@ -308,4 +310,6 @@ footer .w{grid-template-columns:1.3fr 1fr 1fr 1fr}
   .spos{padding:24px 20px}
   .pas2{padding:48px 0}
   .zakl button{padding:10px 12px;font-size:15px}
+  .hero::after{background:linear-gradient(180deg,rgba(8,30,22,.55) 0,rgba(8,30,22,.35) 18%,rgba(8,30,22,.7) 40%,rgba(8,30,22,.9) 70%,rgba(8,30,22,.94) 100%)}
 }
+@media (max-width:380px){.hero h1,.ph h1{font-size:28px}.hero .lead{font-size:15px;margin:10px 0 18px}}
